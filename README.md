@@ -1,7 +1,6 @@
 # latency-budget
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-latency-budget)](https://pypi.org/project/trysac-latency-budget/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-latency-budget)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u239-latency-budget/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u239-latency-budget/actions/workflows/ci.yml)
 
 Per-stage latency budgets for request pipelines: nearest-rank percentiles per window, unbudgeted time, and alerts with trigger and clear hysteresis
@@ -12,8 +11,10 @@ A request that must answer in 800 ms passes through authentication, database, mo
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-latency-budget
+pip install "git+https://github.com/Trysac/u239-latency-budget"
 ```
 
 Requires Python 3.10 or newer. The package has no runtime dependencies.
